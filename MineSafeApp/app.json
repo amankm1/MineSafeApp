@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "MINE SAFE",
+    "slug": "my-app",
+    "version": "1.0.0",
+    "icon": "./assets/Min1.png",
+    "splash": {
+      "image": "./assets/Min1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Min1.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anonymous.myapp"
+    },
+    "assetBundlePatterns": [
+      "assets/*"
+    ]
+  }
+}
